@@ -17,3 +17,7 @@
 * Team Work steht im Vordergrund
 * Codereview entlastet Verantwortung des einzelnen
 * Austausch auch während der Arbeit an verschiedenen Themenblöcken ist immer willkommen
+
+## Coding Guidelines:
+* PSR-12 Standard einhalten
+* Progress -> Feature Branching

@@ -25,3 +25,6 @@
 ## Coding Guidelines:
 * PSR-12 Standard einhalten
 * Progress -> Feature Branching
+
+## Impediments:
+* Austausch zwischen Frontend und Datenbank

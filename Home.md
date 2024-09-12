@@ -5,11 +5,15 @@
 * Jacob B.
 * Sebastian L.
 
+## Celebration Criteria:
+* 
+
 ## D.O.D:
 * Code Review approved
 * Coding Guidelines wurden eingehalten
 * Code wurde getestet
 * (kurzer) Test, bzw. Anleitung für geschriebenen Code wurde verfasst
+* Fortschritt wird Dokumentiert
 
 ## D.O.F:
 * Gemeinsame Pausen einhalten
